@@ -1,1 +1,53 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+<title id="title">OMEN // Agent Showcase</title>
+<desc id="desc">Original animated red and black tactical hooded-agent illustration, fan-made and not official VALORANT artwork.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08090d"/><stop offset=".6" stop-color="#1b1016"/><stop offset="1" stop-color="#350d18"/></linearGradient>
+ <linearGradient id="cloak" x2="1" y2="1"><stop stop-color="#41414b"/><stop offset=".5" stop-color="#171820"/><stop offset="1" stop-color="#08090d"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ff4655" stop-opacity=".45"/><stop offset="1" stop-color="#ff4655" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#ff4655" stroke-opacity=".1"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+ <style>
+ .mono{font-family:'Courier New',monospace;letter-spacing:3px}
+ .small{font-family:'Courier New',monospace;letter-spacing:2px}
+ .pulse{animation:pulse 2.5s ease-in-out infinite}
+ .float{animation:float 4s ease-in-out infinite}
+ .scan{animation:scan 5s linear infinite}
+ .orbit{transform-origin:850px 220px;animation:orbit 18s linear infinite}
+ @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+ @keyframes scan{0%{transform:translateY(-30px);opacity:0}10%{opacity:.5}90%{opacity:.5}100%{transform:translateY(500px);opacity:0}}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ </style>
+</defs>
+<rect width="1200" height="460" rx="18" fill="url(#bg)"/><rect width="1200" height="460" rx="18" fill="url(#grid)"/>
+<ellipse cx="850" cy="230" rx="280" ry="210" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 72H1200M0 388H1200" stroke="#ff4655" stroke-opacity=".35"/>
+<path d="M34 26h48M34 26v48M1166 26h-48M1166 26v48M34 434h48M34 434v-48M1166 434h-48M1166 434v-48" stroke="#ff4655" fill="none" stroke-width="2"/>
+<g fill="#f4f1f2">
+ <text x="66" y="58" class="small" font-size="13" fill="#ff6976">KINGDOM // PERSONNEL DATABASE</text>
+ <text x="66" y="151" class="mono" font-size="68" font-weight="bold">OMEN</text>
+ <text x="70" y="184" class="small" font-size="15" fill="#ff6976">CONTROLLER // CLASSIFIED</text>
+ <path d="M68 211H475" stroke="#ff4655" stroke-width="2"/>
+ <text x="70" y="246" class="small" font-size="12" fill="#aaa">CALLSIGN</text><text x="70" y="270" class="mono" font-size="18">THE UNKNOWN</text>
+ <text x="70" y="310" class="small" font-size="12" fill="#aaa">STATUS</text><text x="70" y="334" class="mono" font-size="18" fill="#ff6976">● ONLINE</text>
+ <text x="70" y="378" class="small" font-size="11" fill="#777">PROFILE OPERATOR // NR-KARIM</text>
+</g>
+<g class="float">
+ <path d="M705 392Q720 315 742 268Q724 218 747 151Q775 75 866 77Q958 78 986 163Q1005 228 970 280Q1008 325 1027 392Z" fill="#050609" stroke="#6f202b" stroke-width="3"/>
+ <path d="M748 185Q757 105 859 93Q952 93 980 184L950 250Q916 282 860 279Q795 278 764 245Z" fill="url(#cloak)" stroke="#55515a" stroke-width="2"/>
+ <path d="M775 186Q811 145 861 145Q917 145 954 187L930 231Q899 255 861 255Q814 252 790 230Z" fill="#090a0f" stroke="#77717a" stroke-opacity=".65"/>
+ <path d="M793 197Q821 180 847 193L837 208Q814 211 793 204ZM875 193Q905 180 931 197L931 204Q905 211 883 208Z" fill="#ff4655" class="pulse"/>
+ <path d="M861 148L851 260M861 148L875 260" stroke="#393841" stroke-width="4"/>
+ <path d="M761 259Q853 306 956 258L1007 392H703Z" fill="url(#cloak)" stroke="#4a2028" stroke-width="2"/>
+ <path d="M756 286L713 392M966 285L1013 392" stroke="#ff4655" stroke-opacity=".7" stroke-width="3"/>
+ <path d="M819 283L861 329L903 283" fill="none" stroke="#8d303a" stroke-width="3"/>
+</g>
+<g class="orbit" fill="none" stroke="#ff4655" stroke-opacity=".42"><ellipse cx="850" cy="220" rx="210" ry="112" stroke-dasharray="5 12"/><ellipse cx="850" cy="220" rx="245" ry="145" stroke-dasharray="2 18"/></g>
+<circle cx="850" cy="220" r="185" fill="none" stroke="#ff4655" stroke-opacity=".15" stroke-dasharray="2 8"/>
+<circle cx="850" cy="220" r="4" fill="#ff4655" class="pulse"/><circle cx="1050" cy="220" r="4" fill="#ff4655" class="pulse"/><circle cx="650" cy="220" r="4" fill="#ff4655" class="pulse"/>
+<g class="small" font-size="10" fill="#ff8992"><text x="1030" y="90">AGENT // 024</text><text x="1030" y="106">THREAT LEVEL: UNKNOWN</text><text x="1030" y="420" text-anchor="end">SIGNAL STABLE // ONLINE</text></g>
+<path d="M1050 118h90M1050 124h55M1050 130h72" stroke="#ff4655" stroke-opacity=".55"/>
+<rect x="0" y="0" width="1200" height="460" fill="#ff4655" opacity=".09" class="scan"/>
+<text x="66" y="420" class="small" font-size="10" fill="#777">FAN-MADE ORIGINAL VECTOR // NOT OFFICIAL RIOT GAMES ART</text>
+</svg>
